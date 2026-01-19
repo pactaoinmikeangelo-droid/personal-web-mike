@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mike/ Personal Space</title>
+<link href="mike" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Montserrat',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:radial-gradient(circle at top,#0f172a,#020617);
+  color:white;
+  overflow-x:hidden;
+}
+
+/* Floating Nav */
+nav{
+  position:fixed;
+  top:20px;
+  left:50%;
+  transform:translateX(-50%);
+  background:rgba(255,255,255,.08);
+  backdrop-filter:blur(12px);
+  padding:12px 30px;
+  border-radius:50px;
+  display:flex;
+  gap:25px;
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+}
+
+nav a:hover{
+  color:#38bdf8;
+}
+
+/* Hero */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero-box{
+  background:rgba(255,255,255,.06);
+  padding:60px;
+  border-radius:30px;
+  backdrop-filter:blur(15px);
+  box-shadow:0 0 60px rgba(56,189,248,.3);
+  animation:float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+}
+
+.hero img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #38bdf8;
+}
+
+.hero h1{
+  margin-top:20px;
+  font-size:48px;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.hero p{
+  margin:15px 0 30px;
+  opacity:.8;
+}
+
+.hero button{
+  padding:14px 40px;
+  border:none;
+  border-radius:30px;
+  background:#38bdf8;
+  color:#020617;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.hero button:hover{
+  background:white;
+}
+
+/* Sections */
+section{
+  padding:120px 12%;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.title h2{
+  font-size:42px;
+}
+
+.glass-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+
+.glass{
+  background:rgba(255,255,255,.06);
+  padding:30px;
+  border-radius:25px;
+  backdrop-filter:blur(12px);
+  transition:.4s;
+}
+
+.glass:hover{
+  transform:translateY(-10px) scale(1.04);
+  box-shadow:0 0 30px rgba(56,189,248,.4);
+}
+
+/* Gallery */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:25px;
+  transition:.4s;
+}
+
+.gallery img:hover{
+  transform:scale(1.08);
+}
+
+/* Contact */
+form{
+  max-width:500px;
+  margin:auto;
+}
+
+input,textarea{
+  width:100%;
+  margin:12px 0;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+}
+
+button.send{
+  width:100%;
+  margin-top:10px;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:40px;
+  opacity:.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#hobbies">Hobbies</a>
+  <a href="#family">Family</a>
+  <a href="#details">Personal</a>
+</nav>
+
+
+<section id="home" class="hero">
+  <div class="hero-box">
+    <img src="mike">
+    <h1>Hi, I'm <span>Mike</span></h1>
+    <p>Welcome to my digital space.</p>
+    <button onclick="location.href='#about'">Explore</button>
+  </div>
+</section>
+
+
+<section id="about">
+  <div class="title"><h2>About Me</h2></div>
+  <div class="glass-grid">
+    <div class="glass">I’m just a simple street boy with big dreams.</div>
+    <div class="glass">I enjoy chilling with friends and learning from life.</div>
+    <div class="glass">Every day is a chance to grow and improve myself.</div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="title"><h2>Professional Skills</h2></div>
+  <div class="glass-grid">
+
+    <div class="glass skill-box">
+      <h4>Communication</h4>
+      <div class="bar"><span style="width:85%"></span></div>
+    </div>
+
+    <div class="glass skill-box">
+      <h4>Teamwork</h4>
+      <div class="bar"><span style="width:80%"></span></div>
+    </div>
+
+    <div class="glass skill-box">
+      <h4>Time Management</h4>
+      <div class="bar"><span style="width:75%"></span></div>
+    </div>
+
+    <div class="glass skill-box">
+      <h4>Problem Solving</h4>
+      <div class="bar"><span style="width:70%"></span></div>
+    </div>
+
+    <div class="glass skill-box">
+      <h4>Creative Thinking</h4>
+      <div class="bar"><span style="width:78%"></span></div>
+    </div>
+
+    <div class="glass skill-box">
+      <h4>Adaptability</h4>
+      <div class="bar"><span style="width:82%"></span></div>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="hobbies">
+  <div class="title"><h2>My Hobbies</h2></div>
+  <div class="glass-grid">
+    <div class="glass">🏀 Playing Basketball</div>
+    <div class="glass">🎧 Listening to Music</div>
+    <div class="glass">🎮 Mobile & PC Games</div>
+    <div class="glass">🚶 Night Walks</div>
+    <div class="glass">📸 Taking Photos</div>
+    <div class="glass">🤝 Hanging Out with Friends</div>
+  </div>
+</section>
+
+
+<section id="family">
+  <div class="title"><h2>My Family</h2></div>
+  <div class="gallery">
+    <img src="papa">
+    <img src="mama">
+    <img src="siblings">
+  </div>
+</section>
+
+
+<section id="details">
+  <div class="title"><h2>Personal Details</h2></div>
+  <div class="glass-grid">
+    <div class="glass">👤 Name: Mike Pactao-in</div>
+    <div class="glass">🎂 Age: 18</div>
+    <div class="glass">📍 Location: Harada Butai Sulop Davao del Sur</div>
+    <div class="glass">📧 Email: yourname@email.com</div>
+    <div class="glass">📱 Contact: 09679050113</div>
+    <div class="glass">💡 Motto: Keep learning, keep growing.</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Mike pactao-in</p>
+</footer>
+
+</body>
+</html>
